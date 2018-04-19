@@ -159,9 +159,9 @@ If you are running mpd on a different computer from your web server then you mig
 
 `bind_to_address    "ip.address.of.this.computer"`
 
-### Music Collection Fails To Build
+## Music Collection Fails To Build
 
-**MPD and Large Music Collections**
+### MPD and Large Music Collections
 If your music collection is quite large you may need to tweak a couple of settings in mpd.
 Edit /etc/mpd.conf (or wherever your mpd conf file is) and find the line (or add the line) for max_output_buffer_size and connection_timeout
 
@@ -169,7 +169,7 @@ Edit /etc/mpd.conf (or wherever your mpd conf file is) and find the line (or add
 
 `max_output_buffer_size    "32768"`
 
-**Very Large Collections**
+### Very Large Collections
 
 You may fall foul of web server timeouts when trying to build very large music collections. You can hopefully fix this.
 

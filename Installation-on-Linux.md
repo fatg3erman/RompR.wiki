@@ -94,7 +94,7 @@ Paste in the following lines, remembering to change /PATH/TO/ROMPR as above, and
 
 Save the file (Ctrl-X in nano, then answer 'Y'). Now link the configuration so it is enabled
 
-`sudo ln -s /etc/nginx/sites-available/rompr /etc/nginx/sites-enabled/`
+`sudo ln -s /etc/nginx/sites-available/rompr /etc/nginx/sites-enabled/rompr`
 
 ### Edit the hosts file
 To make your browser capable of accessing www.myrompr.net we need to edit your hosts file so the computer knows where www.myrompr.net actually is.
